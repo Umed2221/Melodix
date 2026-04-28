@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 223 43% 10%;
+    --foreground: 210 40% 98%;
+
+    --card: 223 33% 14%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 223 33% 14%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 151 74% 45%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 221 24% 20%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 221 24% 20%;
+    --muted-foreground: 214 24% 78%;
+
+    --accent: 221 25% 24%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 221 22% 28%;
+    --input: 221 22% 28%;
+    --ring: 151 74% 45%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 223 47% 11%;
+    --sidebar-foreground: 213 31% 88%;
+    --sidebar-primary: 151 74% 45%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 221 30% 19%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 221 29% 18%;
+    --sidebar-ring: 151 74% 45%;
+
+    /* Custom tokens */
+    --surface-hover: 221 28% 21%;
+    --surface-active: 221 28% 26%;
+    --player-bg: 223 39% 11%;
+    --gradient-spotify: linear-gradient(180deg, hsl(222 34% 22%) 0%, hsl(223 43% 10%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(162 90% 43% / 0.28) 0%, hsl(190 92% 60% / 0.16) 24%, hsl(343 72% 50% / 0.18) 56%, hsl(34 92% 63% / 0.08) 72%, hsl(223 43% 10%) 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(34, 211, 238, 0.12), transparent 24%),
+      radial-gradient(circle at 78% 12%, rgba(16, 185, 129, 0.16), transparent 28%),
+      radial-gradient(circle at 58% 110%, rgba(190, 24, 93, 0.14), transparent 25%),
+      radial-gradient(circle at 18% 88%, rgba(244, 63, 94, 0.1), transparent 22%),
+      radial-gradient(circle at 48% 30%, rgba(255, 255, 255, 0.045), transparent 28%),
+      linear-gradient(180deg, rgba(9, 14, 28, 0.14), rgba(5, 9, 20, 0.6));
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(220 18% 34%);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(220 20% 42%);
+  }
+}
+
+@layer utilities {
+  .spotify-gradient {
+    background: var(--gradient-spotify);
+  }
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+  .glass {
+    backdrop-filter: blur(20px);
+    background: linear-gradient(180deg, hsl(223 34% 16% / 0.88), hsl(223 31% 12% / 0.78));
+  }
+  .text-spotify {
+    color: hsl(var(--primary));
+  }
+  .line-clamp-1 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+  }
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+}

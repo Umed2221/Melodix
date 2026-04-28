@@ -1,0 +1,48 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="48" fill="url(#bg)" />
+  <path d="M0 462C142 418.667 256 397 342 397C471 397 574 439.333 700 439.333C835.333 439.333 960.667 390.556 1200 293V630H0V462Z" fill="url(#wash)" fill-opacity="0.55" />
+  <circle cx="958" cy="132" r="82" fill="url(#orb)" />
+  <circle cx="958" cy="132" r="162" fill="url(#orbFade)" />
+  <rect x="88" y="104" width="148" height="148" rx="42" fill="#132432" stroke="url(#frame)" stroke-opacity="0.45" stroke-width="2" />
+  <path d="M134 212V129.5C134 118.178 143.178 109 154.5 109C165.822 109 175 118.178 175 129.5V161.5C175 167.299 179.701 172 185.5 172C191.299 172 196 167.299 196 161.5V145.5C196 134.178 205.178 125 216.5 125C227.822 125 237 134.178 237 145.5V212" stroke="url(#mark)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M144 205C154.667 197.667 164.889 193.667 174.667 193C184.444 192.333 195.556 194.444 208 199.333" stroke="url(#trail)" stroke-width="7" stroke-linecap="round" />
+  <circle cx="214" cy="116" r="8" fill="#F78DA7" />
+  <text x="286" y="180" fill="#F6FBFF" font-family="Inter, Arial, sans-serif" font-size="84" font-weight="800">Melodix</text>
+  <text x="288" y="234" fill="#7EEFD2" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="10">MUSIC PLATFORM</text>
+  <text x="90" y="356" fill="#EAF5FF" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700">Треки, клипы, артисты и рекомендации</text>
+  <text x="90" y="418" fill="#A9BDD1" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="500">Один ритм для музыки, профиля и персональных подборок.</text>
+  <defs>
+    <linearGradient id="bg" x1="98" y1="52" x2="1060" y2="592" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102A3A" />
+      <stop offset="0.45" stop-color="#101D2A" />
+      <stop offset="1" stop-color="#1A1323" />
+    </linearGradient>
+    <linearGradient id="wash" x1="120" y1="390" x2="1150" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2CE2B4" stop-opacity="0.26" />
+      <stop offset="0.45" stop-color="#63D2F9" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#F67DA4" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="frame" x1="102" y1="112" x2="226" y2="238" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72F6D1" />
+      <stop offset="0.55" stop-color="#63D2F9" />
+      <stop offset="1" stop-color="#F18AAA" />
+    </linearGradient>
+    <linearGradient id="mark" x1="132" y1="109" x2="243" y2="213" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39F4A8" />
+      <stop offset="0.48" stop-color="#34D8E7" />
+      <stop offset="1" stop-color="#E4568E" />
+    </linearGradient>
+    <linearGradient id="trail" x1="146" y1="201" x2="211" y2="201" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7CF3D6" />
+      <stop offset="1" stop-color="#F67DA4" />
+    </linearGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(958 132) rotate(90) scale(82)">
+      <stop stop-color="#35E5B9" stop-opacity="0.26" />
+      <stop offset="1" stop-color="#35E5B9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbFade" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(958 132) rotate(90) scale(162)">
+      <stop stop-color="#F78DA7" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#F78DA7" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+</svg>
